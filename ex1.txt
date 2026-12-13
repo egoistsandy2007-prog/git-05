@@ -1,2 +1,1 @@
-this is sandy here
-This is a remote change for Git practical.
+This is another remote update.
